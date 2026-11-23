@@ -7,7 +7,9 @@
 
 Инженерные трекеры фреймворка (roadmap, порт Cupertino, матрицы паритета)
 остаются в коде: `Plumix/docs/FRAMEWORK_PLAN.md`, `Plumix/docs/CUPERTINO_TODO.md`,
-`Plumix/docs/ai/`. История изменений — `CHANGELOG.md` каждого репо.
+`Plumix/docs/ai/`. История изменений — `CHANGELOG.md` каждого репо. Политика
+версий пакетов (версия = версия портируемого upstream, `-preview.N` до
+полного паритета) — `Plumix/docs/VERSIONING.md` (с 2026-11-23).
 
 Перенесены из `Plumix/meta/` и `NetBench/IDEA.md` 2026-10-24. Обновлять
 таблицу при смене статуса документа.

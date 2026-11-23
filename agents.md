@@ -15,7 +15,7 @@ all under `github.com/Plumix-Net` unless noted):
   `src/Plumix.slnx`; roadmap — `Plumix/docs/FRAMEWORK_PLAN.md`; developer
   reference — `Plumix/AGENTS.md`.
 - `Plumix.Packages` — ports of popular Flutter packages (`Plumix.Provider`,
-  `Plumix.Bloc`, `Plumix.Slang`), solution `src/Plumix.Packages.slnx`. Switches
+  `Plumix.Bloc` with `Plumix.Bloc.Core`, `Plumix.Slang`), solution `src/Plumix.Packages.slnx`. Switches
   to a project reference on `../Plumix` when the sibling exists
   (`-p:UsePlumixLocal=false` to opt out). See `Plumix.Packages/AGENTS.md`.
 - `NetBench` — demo app: HTTP load-testing tool, Avalonia on desktop/browser,
@@ -49,7 +49,11 @@ Planning documents (tracked by the umbrella repo):
   `Plumix.Packages/src/Directory.Packages.props`.
 - `NetBench` pins Plumix NuGet versions; bump them after a Plumix /
   Plumix.Packages release.
-- All Plumix NuGet packages share one version line with `Plumix.Packages`.
+- Every NuGet package carries the version of the upstream it ports (Flutter
+  3.47.0 for `Plumix` and hosts, `material_ui`/`cupertino_ui` for
+  `Plumix.Material`/`Plumix.Cupertino`, the pub package for each
+  `Plumix.Packages` port), `-preview.N` until full parity. Policy:
+  `Plumix/docs/VERSIONING.md`; numbers: each repo's `src/Versions.props`.
 - Product/marketing decisions live in `docs/`; code facts live in each repo's
   `AGENTS.md`. When they disagree, the code wins — fix the doc.
 - Landing copy, GitHub About and NuGet `Description` fields follow
@@ -84,7 +88,10 @@ npm run dev
    `CHANGELOG.md` and tracking docs.
 2. If `Plumix.Packages` is affected, build it against the local sibling
    (default) before releasing.
-3. Release: tag `v*.*.*` in `Plumix`, then in `Plumix.Packages`.
+3. Release: bump `src/Versions.props`, then push one tag per bumped line —
+   `Plumix`: `v*`, `cupertino-v*`, `material-v*`; `Plumix.Packages`:
+   `provider-v*`, `bloc-core-v*`, `bloc-v*`, `slang-v*` (all tags of a
+   commit in one push). Plumix first when the packages need it.
 4. Bump versions in `NetBench` and verify it builds.
 
 ## 4) Documents
