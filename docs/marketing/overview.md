@@ -2,7 +2,7 @@
 
 > Flutter-inspired UI framework for .NET. Build declarative, widget-based applications in C# using the same architecture as Flutter — Widget, Element, RenderObject — on .NET 11, with native Impeller hosts on Android and iOS and Avalonia on desktop and in the browser.
 
-_Updated 2026-11-23._
+_Updated 2026-12-12._
 
 **Website:** https://plumix.net/
 **GitHub:** https://github.com/Plumix-Net/Plumix
@@ -131,8 +131,8 @@ dotnet new plumix-app -n HelloPlumix
 
 ## Current status
 
-**Version:** `1.0.0-preview.9` (with `Plumix.Templates`)
-**Phase:** M1–M6 done; native Android and iOS hosts shipped (`1.0.0-preview.6`–`.9`); next — `v1.0.0-rc.1`, the API freeze
+**Version:** `Plumix 3.47.0-preview.3`, `Plumix.Material 1.11.1-preview.2`, `Plumix.Cupertino 1.1.7-preview.2` — each package carries the version of the upstream it ports, `-preview.N` until full parity
+**Phase:** M1–M6 done; native Android and iOS hosts and `Plumix.Templates` shipped; next — the API freeze, then the parity releases (`3.47.0` / `1.11.1` / `1.1.7`)
 
 | Area | Status |
 |------|--------|
@@ -148,7 +148,7 @@ dotnet new plumix-app -n HelloPlumix
 | Native Android and iOS hosts | ✅ Shipped (`Plumix.Android`, `Plumix.iOS`) |
 | Cross-host parity and stability | ✅ Complete (M5) |
 | Project template (`dotnet new plumix-app`) | ✅ Shipped (`Plumix.Templates`) |
-| v1.0 release candidate (API freeze) | 📋 Planned |
+| API freeze, then parity releases | 📋 Planned |
 
 ---
 
