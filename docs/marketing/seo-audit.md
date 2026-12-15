@@ -28,6 +28,8 @@
   даты сборки, удалены `favicon.jpg` и `placeholder.svg`.
 - Блог: `/blog`, 4 поста (кластеры A, C, D + релиз), RSS, `BlogPosting`, OG-картинка на пост,
   посты — отдельные lazy-чанки.
+- 2026-12-15: добавлены ещё 4 поста — релиз `3.47.0-preview`, #6, #8, #9 из плана в разделе 6;
+  задеплоены (`landing`, ветка `release`, коммит `2cdf2d3`), в блоге 8 постов.
 
 Не сделано — нужно руками:
 
@@ -267,6 +269,13 @@ tekrevol, alternativeto. Профиль ссылок у них средний, �
 | 10 | p50, p95, p99: reading latency percentiles in a load test | I | medium | полдня |
 | 11 | Writing a custom RenderObject in C# | D | medium | 1 день |
 | 12 | Plumix 0.4 beta: full Cupertino port, Android and iOS hosts (анонс релиза) | A | high | полдня |
+
+Статус на 2026-12-15: с 2026-10-24 опубликованы #1, #3, #4, #12 (`flutter-for-csharp-developers`,
+`port-flutter-widget-to-csharp`, `widget-element-renderobject-explained`, `plumix-0-4-beta`);
+2026-12-15 добавлены #6 (`android-ios-app-in-csharp-without-maui` — с iOS и Native AOT),
+#8 (`bloc-provider-for-dotnet` — плюс Slang и плагины входа и покупок), #9
+(`how-we-built-netbench`) и пост релиза `plumix-3-47-preview`; не написаны #2, #5, #7, #10, #11.
+Кросспостинга на dev.to у новых постов нет.
 
 Посты релизов (#12) — на каждый тег `v*.*.*`: это свежесть сайта и
 поводы для рассылок и соцсетей.
