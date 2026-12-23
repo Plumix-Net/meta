@@ -1,10 +1,10 @@
 # NetBench — тексты витрины App Store, Mac App Store и Google Play
 
-Актуально на 2026-12-23 (desktop 1.2.0, мобильные 1.3.0). Копирайт витрины App Store (iPhone и Mac) и Google Play. Выгружает его fastlane
+Актуально на 2026-12-23 (desktop 1.2.0, iPhone 1.3.0, Android 1.3.1). Копирайт витрины App Store (iPhone и Mac) и Google Play. Выгружает его fastlane
 из `NetBench/fastlane/metadata` — при правке текста меняйте оба места (при расхождении верен репозиторий). Технические ответы
 (App Review notes, Data safety, рейтинг) — в `NetBench/store/README.md`.
 
-Статус витрин на 2026-12-23: App Store (iPhone, <https://apps.apple.com/app/id6826672326>) — опубликована 1.1.1, 1.3.0 (редизайн мобилы) отправлена на ревью; Google Play — 1.3.0 выпущена в production, проходит проверку Google;
+Статус витрин на 2026-12-23: App Store (iPhone, <https://apps.apple.com/app/id6826672326>) — опубликована 1.1.1, 1.3.0 (редизайн мобилы) отправлена на ревью; Google Play — 1.3.1 (исправление кнопки «Назад») отправлена в production, проверка Google не подтверждена;
 Mac App Store — опубликована 1.1.0, 1.2.0 (редизайн desktop) отправлена на ревью; desktop-установщики 1.2.0 — на GitHub Releases.
 Тексты мобильного описания — под редизайн 1.3.0 (один экран сценария, эталон, проверка запроса).
 
