@@ -6,6 +6,7 @@
 
 Статус витрин на 2026-12-23: App Store (iPhone, <https://apps.apple.com/app/id6826672326>) и Google Play — опубликована 1.1.1;
 Mac App Store — опубликована 1.1.0, 1.2.0 (редизайн desktop) отправлена на ревью; desktop-установщики 1.2.0 — на GitHub Releases.
+Тексты мобильного описания уже обновлены под редизайн мобилы (один экран сценария, эталон, проверка запроса) — он ещё не выпущен.
 
 Лимиты символов указаны в скобках. Конкурентов (k6, wrk, JMeter) в ключевых словах
 и описании не упоминаем — Apple отклоняет чужие торговые марки в метаданных.
@@ -53,16 +54,18 @@ to "how does my API hold up?" — right from their phone.
 Enter a URL, choose how many virtual users to simulate and for how long, and start
 the run. NetBench shows live metrics while the test is running:
 
-• Requests per second with a live throughput chart
-• p95 latency, updated four times per second
-• Error rate and HTTP status code breakdown
+• p95 latency with a live chart, updated four times per second
+• Requests per second and the total number of requests
+• Error rate
 
-When the run finishes you get a full report: average and total requests, latency
-percentiles (min, p50, mean, p95, p99, max) and status codes. Share it as a text
-summary, an HTML report, a CSV table or JSON data.
+When the run finishes you get a full report: total requests, requests per second,
+errors, p50, p95 and p99 latency, and status codes. Mark a run as the baseline, and
+NetBench tells you what got worse in the next ones. Share a report as a text summary,
+an HTML report, a CSV table or JSON data.
 
-Save frequent targets as scenarios with their own method, users and duration, and
-keep a history of recent runs on the home screen.
+Save frequent targets as scenarios with their own method, headers, body, users and
+duration. Each one keeps its recent runs. “Check” sends a single request first,
+without load.
 
 Built for testing your own services:
 • Runs from a phone are limited to 50 virtual users and 5 minutes
@@ -104,16 +107,18 @@ NetBench — инструмент нагрузочного тестирован�
 Введите адрес, выберите, сколько виртуальных пользователей имитировать и как долго,
 и запустите прогон. Пока он идёт, NetBench показывает метрики в реальном времени:
 
-• Запросы в секунду и живой график пропускной способности
-• p95 задержки — обновляется четыре раза в секунду
-• Доля ошибок и разбивка по кодам ответа HTTP
+• p95 задержки с живым графиком — обновляется четыре раза в секунду
+• Запросы в секунду и общее число запросов
+• Доля ошибок
 
-По завершении — полный отчёт: средний и общий объём запросов, перцентили задержки
-(min, p50, среднее, p95, p99, max) и коды ответов. Отчётом можно поделиться
-текстом, HTML-отчётом, таблицей CSV или данными JSON.
+По завершении — полный отчёт: число запросов, запросы в секунду, ошибки, задержки p50,
+p95 и p99 и коды ответов. Сделайте прогон эталоном — и NetBench скажет, что стало хуже
+в следующих. Отчётом можно поделиться текстом, HTML-отчётом, таблицей CSV или данными
+JSON.
 
-Частые цели сохраняются как сценарии со своим методом, числом пользователей
-и длительностью, а история последних прогонов — на главном экране.
+Частые цели сохраняются как сценарии со своим методом, заголовками, телом, числом
+пользователей и длительностью, и у каждого — свои последние прогоны. «Проверить»
+сначала отправит один запрос, без нагрузки.
 
 Для тестирования своих сервисов:
 • С телефона — до 50 виртуальных пользователей и 5 минут за прогон
