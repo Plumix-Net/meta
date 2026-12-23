@@ -1,12 +1,11 @@
 # NetBench — тексты витрины App Store, Mac App Store и Google Play
 
-Актуально на 2026-11-21 (версия 1.0.1). Копирайт витрины App Store (iPhone и Mac) и Google Play. Выгружает его fastlane
+Актуально на 2026-12-23 (desktop 1.2.0, мобильные 1.1.1). Копирайт витрины App Store (iPhone и Mac) и Google Play. Выгружает его fastlane
 из `NetBench/fastlane/metadata` — при правке текста меняйте оба места (при расхождении верен репозиторий). Технические ответы
 (App Review notes, Data safety, рейтинг) — в `NetBench/store/README.md`.
 
-Статус витрин на 2026-11-23: App Store (iPhone) — опубликован, версия 1.0.1
-(<https://apps.apple.com/app/id6826672326>), 1.1.0 на ревью; Mac App Store — 1.1.0 на ревью; Google Play — закрытый
-тест (1.1.0), production недоступен до выдачи доступа аккаунту разработчика.
+Статус витрин на 2026-12-23: App Store (iPhone, <https://apps.apple.com/app/id6826672326>) и Google Play — опубликована 1.1.1;
+Mac App Store — опубликована 1.1.0, 1.2.0 (редизайн desktop) отправлена на ревью; desktop-установщики 1.2.0 — на GitHub Releases.
 
 Лимиты символов указаны в скобках. Конкурентов (k6, wrk, JMeter) в ключевых словах
 и описании не упоминаем — Apple отклоняет чужие торговые марки в метаданных.
@@ -136,12 +135,12 @@ NetBench — открытое приложение-витрина Plumix, Flutte
 `NetBench/fastlane/metadata/macos/{en-US,ru}/`. Отличия от iPhone-текста:
 
 - без «прямо с телефона» и мобильных лимитов (на Mac лимитов нет — заявляем «высокую нагрузку с одного Mac»);
-- в описании — то, чего нет на мобиле: разгон, пауза между запросами, шаги запросов, сравнение двух сценариев бок о бок;
+- в описании — то, чего нет на мобиле: разгон, пауза между запросами, шаги запросов с заголовками и телом, сравнение прогонов с эталоном;
 - последний абзац: desktop написан на .NET и Avalonia, iPhone-версия — витрина Plumix (не «весь интерфейс на Plumix»).
 
 Скриншоты Mac (2880×1800, en/ru): «Watch RPS, p95 latency and errors live» / «RPS, p95 и ошибки в реальном времени»,
-«Percentiles, status codes and exports» / «Перцентили, коды ответов и экспорт», «Compare scenarios side by side» /
-«Сравнение сценариев бок о бок», «Scenarios with ramp-up, think time and steps» / «Сценарии с разгоном, паузами и шагами».
+«Percentiles, status codes and exports» / «Перцентили, коды ответов и экспорт», «Compare every run with your baseline» /
+«Сравнение каждого прогона с эталоном», «Scenarios with ramp-up, think time and steps» / «Сценарии с разгоном, паузами и шагами».
 
 ## Графика
 
