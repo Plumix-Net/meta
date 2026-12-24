@@ -1,5 +1,5 @@
 ---
-# Draft for dev.to (paste the whole file into the editor). Updated 2026-12-09.
+# Draft for dev.to (paste the whole file into the editor). Updated 2026-12-24.
 title: "Porting Flutter's framework to C#: the architecture decisions behind Plumix"
 published: false
 description: "A line-by-line port of Flutter's widget, element and render layers to .NET: where C# refuses to be Dart, how the core lost its last Skia reference, and what Impeller's C API does not give you."
@@ -75,7 +75,7 @@ public sealed class Spacer : StatelessWidget
 The first line matters more than it looks. A strict port only stays strict if drift is visible, so the project keeps four mechanical records:
 
 - Every framework file starts with a `// Dart parity source:` marker. A script reads the markers and generates a map from each Dart file to its C# files, tests and demos.
-- Parity is defined against a pinned Flutter revision. The suite has about 12,800 tests and runs in under a minute, and many of them are ports of Flutter's own test files, because those are the most reliable record of exact defaults.
+- Parity is defined against a pinned Flutter revision. The suite has about 28,400 tests and runs in a few minutes, and many of them are ports of Flutter's own test files, because those are the most reliable record of exact defaults.
 - Every intentional difference from Flutter gets one row in a divergence registry, with a "close condition" column.
 - The sample gallery exists twice, in C# and in real Flutter, and a change to one must land in the other.
 
@@ -166,7 +166,7 @@ Two more things the prototype taught me:
 
 Impeller's C API can lay out paragraphs with Flutter's own text stack, and using it would have been the shortest path. But it has no placeholders for inline widgets and no selection rectangles, and without those there is no `EditableText`.
 
-So on the native hosts HarfBuzz shapes the text, the framework breaks lines with its own code, and Impeller draws ready glyph runs. The .NET bindings are [NImpeller](https://github.com/AvaloniaUI/NImpeller), maintained by the Avalonia team. The two calls this design needs, creating a typeface from bytes and drawing glyph runs, were in its source but not in its published package, so Plumix builds the bindings from a fork and ships them as `Plumix.NImpeller`.
+So on the native hosts HarfBuzz shapes the text, the framework breaks lines with its own code, and Impeller draws ready glyph runs. The .NET bindings are [NImpeller](https://github.com/AvaloniaUI/NImpeller), maintained by the Avalonia team. The two calls this design needs, creating a typeface from bytes and drawing glyph runs, were in its source but not in its published package, so for a while Plumix shipped its own build of the bindings. Since December the official `Avalonia.NImpeller` package has both.
 
 Other gaps in the C API and what replaced them:
 
@@ -197,13 +197,13 @@ public sealed class MainActivity : PlumixActivity
 
 ## Decision 7: the version number is the upstream's
 
-`Plumix 3.47.0-preview.3` means "a port of Flutter 3.47.0 that has not reached full parity yet". When it does, it ships as `3.47.0`, and fixes after that add a fourth segment. `Plumix.Material` follows the `material_ui` package and `Plumix.Cupertino` follows `cupertino_ui` in the same way.
+`Plumix 3.47.0` means "a port of Flutter 3.47.0, at parity". While the port was catching up it was `3.47.0-preview.N`, and fixes after parity add a fourth segment, as in `3.47.0.2`. `Plumix.Material` follows the `material_ui` package and `Plumix.Cupertino` follows `cupertino_ui` in the same way.
 
 The cost is that the major version cannot signal my own breaking changes. In exchange, the number answers the first question a Flutter developer asks, which is "which Flutter is this?".
 
 ## What is not done
 
-- Everything is in preview. The Material and Cupertino ports were validated against the 1.0.0 packages, and the delta up to the current pins is an open list.
+- The framework, Material and Cupertino are stable, but the ports of `provider`, `bloc` and `slang` are still in preview.
 - Android renders on GLES. Vulkan on Android does not work through the Impeller C SDK yet.
 - No external textures on the native hosts, as said above.
 - I have phone measurements for Android only. The iOS host is checked in the simulator and by end-to-end tests, and device numbers are still to be taken.

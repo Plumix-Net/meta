@@ -1,6 +1,8 @@
 # Plumix — Package Descriptions
 
-Copy-paste descriptions for NuGet, package registries, and release notes.
+Copy-paste descriptions for NuGet and package registries.
+
+_Updated 2026-12-24._
 
 ---
 
@@ -17,7 +19,7 @@ Plumix is a Flutter-inspired UI framework for .NET that implements Flutter's Wid
 
 Build declarative, cross-platform UIs with the same primitives as Flutter — `StatelessWidget`, `StatefulWidget`, `BuildContext`, `RenderObject`, `InheritedWidget` — and target Windows, macOS, Linux, WebAssembly, Android, and iOS from a single codebase.
 
-The framework owns its own render pipeline (layout, paint, compositing, semantics) and its own value types (`Offset`, `Size`, `Rect`, `FontWeight`, images, shaders): its public API names no host type. Windowing, input and drawing come from a host package — `Plumix.Avalonia` (desktop, web, iOS, Android) or the native `Plumix.Android`. Gesture recognition, navigation, scrolling, focus management, and the full widget lifecycle are all implemented inside Plumix.
+The framework owns its own render pipeline (layout, paint, compositing, semantics) and its own value types (`Offset`, `Size`, `Rect`, `FontWeight`, images, shaders): its public API names no host type. Windowing, input and drawing come from a host package — `Plumix.Avalonia` (desktop, web) or the native `Plumix.Android` and `Plumix.iOS`. Gesture recognition, navigation, scrolling, focus management, and the full widget lifecycle are all implemented inside Plumix.
 
 **What's included in the core package:**
 - Widget/Element/RenderObject architecture (`StatelessWidget`, `StatefulWidget`, `State`, reconciliation)
@@ -38,10 +40,10 @@ The framework owns its own render pipeline (layout, paint, compositing, semantic
 **NuGet URL:** https://www.nuget.org/packages/Plumix.Avalonia/
 
 ### Short
-Avalonia host for Plumix: run a Flutter-style widget app in an Avalonia window, browser canvas, iOS view or Android activity.
+Avalonia host for Plumix: run a Flutter-style widget app in an Avalonia window or browser canvas.
 
 ### Medium
-Plumix.Avalonia hosts a Plumix widget tree on Avalonia. Derive your app from `PlumixApplication` (or place a `PlumixHost` control in any Avalonia window) and Plumix renders, handles input, text input, accessibility and windowing through Avalonia on Windows, macOS, Linux, WebAssembly, iOS and Android.
+Plumix.Avalonia hosts a Plumix widget tree on Avalonia. Derive your app from `PlumixApplication` (or place a `PlumixHost` control in any Avalonia window) and Plumix renders, handles input, text input, accessibility and windowing through Avalonia on Windows, macOS, Linux and WebAssembly.
 
 Mixing Plumix screens with Avalonia controls? `Plumix.Hosting.AvaloniaInterop` converts colors, insets, matrices and geometry between the two.
 
@@ -89,7 +91,7 @@ Plumix.Templates installs the `plumix-app` template: `dotnet new plumix-app -n M
 Impeller rendering backend for Plumix's native hosts: display lists, text, images and shaders on Flutter's renderer.
 
 ### Medium
-Plumix.Impeller draws a Plumix app with Impeller, the renderer of the Flutter engine, through the NImpeller bindings (`Plumix.NImpeller`). It plays the framework's display lists and layers, shapes text with HarfBuzz into Impeller glyph runs, decodes images and compiles fragment programs. Native host packages such as `Plumix.Android` and `Plumix.iOS` reference it; apps do not use it directly.
+Plumix.Impeller draws a Plumix app with Impeller, the renderer of the Flutter engine, through the NImpeller bindings (`Avalonia.NImpeller`). It plays the framework's display lists and layers, shapes text with HarfBuzz into Impeller glyph runs, decodes images and compiles fragment programs. Native host packages such as `Plumix.Android` and `Plumix.iOS` reference it; apps do not use it directly.
 
 ## Plumix.Material
 
@@ -128,35 +130,12 @@ Cupertino (iOS/macOS) adaptive widget library for the Plumix framework.
 
 Provides iOS/macOS-styled components that match Flutter's Cupertino widget library, enabling platform-adaptive UIs that automatically use the correct visual style per platform.
 
-**Current components:**
-- `CupertinoCheckbox` — iOS-style checkbox
-- `CupertinoRadio` — iOS-style radio button
-
-More components are added each release alongside Material coverage.
+**Components:** every control of Flutter's `cupertino_ui` 1.1.7
+- **Structure:** `CupertinoApp`, `CupertinoPageScaffold`, `CupertinoTabScaffold`, navigation and tab bars, iOS-style routes and sheets
+- **Controls:** buttons, `CupertinoSwitch`, `CupertinoSlider`, `CupertinoCheckbox`, `CupertinoRadio`, segmented controls, text and search fields
+- **Pickers, dialogs and menus:** date, time and wheel pickers, alert dialogs, action sheets, context menus
 
 Requires `Plumix` (core).
-
----
-
-## Release notes template
-
-```
-## Plumix X.Y.Z
-
-### New
-- ...
-
-### Changed
-- ...
-
-### Fixed
-- ...
-
-**Install:**
-dotnet add package Plumix --version X.Y.Z
-dotnet add package Plumix.Material --version X.Y.Z
-dotnet add package Plumix.Cupertino --version X.Y.Z
-```
 
 ---
 

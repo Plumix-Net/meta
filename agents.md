@@ -10,12 +10,12 @@ Code repositories (each is its own git repo, ignored by the umbrella repo,
 all under `github.com/Plumix-Net` unless noted):
 
 - `Plumix` — the framework: Flutter-like `Widget`/`Element`/`RenderObject`
-  layer in C# on .NET 11, Avalonia as platform host. NuGet `Plumix`,
-  `Plumix.Material`, `Plumix.Cupertino`, `Plumix.Android`. Solution
+  layer in C# on .NET 11, native Impeller hosts on Android/iOS, Avalonia on desktop/browser. NuGet `Plumix`,
+  `Plumix.Material`, `Plumix.Cupertino`, hosts `Plumix.Android`, `Plumix.iOS`, `Plumix.Avalonia`. Solution
   `src/Plumix.slnx`; roadmap — `Plumix/docs/FRAMEWORK_PLAN.md`; developer
   reference — `Plumix/AGENTS.md`.
 - `Plumix.Packages` — ports of popular Flutter packages (`Plumix.Provider`,
-  `Plumix.Bloc` with `Plumix.Bloc.Core`, `Plumix.Slang`), solution `src/Plumix.Packages.slnx`. Switches
+  `Plumix.Bloc` with `Plumix.Bloc.Core`, `Plumix.Slang`, sign-in and purchase plugins), solution `src/Plumix.Packages.slnx`. Switches
   to a project reference on `../Plumix` when the sibling exists
   (`-p:UsePlumixLocal=false` to opt out). See `Plumix.Packages/AGENTS.md`.
 - `NetBench` — demo app: HTTP load-testing tool, Avalonia on desktop/browser,
@@ -52,7 +52,7 @@ Planning documents (tracked by the umbrella repo):
 - Every NuGet package carries the version of the upstream it ports (Flutter
   3.47.0 for `Plumix` and hosts, `material_ui`/`cupertino_ui` for
   `Plumix.Material`/`Plumix.Cupertino`, the pub package for each
-  `Plumix.Packages` port), `-preview.N` until full parity. Policy:
+  `Plumix.Packages` port): `-preview.N` until full parity, then `X.Y.Z`, then `X.Y.Z.N`. Policy:
   `Plumix/docs/VERSIONING.md`; numbers: each repo's `src/Versions.props`.
 - Product/marketing decisions live in `docs/`; code facts live in each repo's
   `AGENTS.md`. When they disagree, the code wins — fix the doc.
@@ -90,8 +90,8 @@ npm run dev
    (default) before releasing.
 3. Release: bump `src/Versions.props`, then push one tag per bumped line —
    `Plumix`: `v*`, `cupertino-v*`, `material-v*`; `Plumix.Packages`:
-   `provider-v*`, `bloc-core-v*`, `bloc-v*`, `slang-v*` (all tags of a
-   commit in one push). Plumix first when the packages need it.
+   `provider-v*`, `bloc-core-v*`, `bloc-v*`, `slang-v*`, `google-sign-in-v*`,
+   `sign-in-with-apple-v*`, `in-app-purchase-v*` (at most three tags per push). Plumix first when the packages need it.
 4. Bump versions in `NetBench` and verify it builds.
 
 ## 4) Documents

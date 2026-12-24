@@ -2,7 +2,7 @@
 
 > Flutter-inspired UI framework for .NET. Build declarative, widget-based applications in C# using the same architecture as Flutter — Widget, Element, RenderObject — on .NET 11, with native Impeller hosts on Android and iOS and Avalonia on desktop and in the browser.
 
-_Updated 2026-12-12._
+_Updated 2026-12-24._
 
 **Website:** https://plumix.net/
 **GitHub:** https://github.com/Plumix-Net/Plumix
@@ -97,7 +97,7 @@ Under the hood, a host only supplies the platform: on Android and iOS, Plumix's 
 - The 8,825-icon `Icons` catalog and localizations for 119 locales
 
 ### Cupertino library
-- Strict port of Flutter's Cupertino library (M6, closed 2026-10-27): `CupertinoApp`, navigation and tab bars, pickers, text fields, sheets, context menus, iOS-style routes; Material `.Adaptive` factories compose the Cupertino widgets as Flutter does
+- Strict port of Flutter's Cupertino library: `CupertinoApp`, navigation and tab bars, pickers, text fields, sheets, context menus, iOS-style routes; Material `.Adaptive` factories compose the Cupertino widgets as Flutter does
 
 ### Platform targets
 | Platform | Host | Status |
@@ -131,8 +131,8 @@ dotnet new plumix-app -n HelloPlumix
 
 ## Current status
 
-**Version:** `Plumix 3.47.0-preview.3`, `Plumix.Material 1.11.1-preview.2`, `Plumix.Cupertino 1.1.7-preview.2` — each package carries the version of the upstream it ports, `-preview.N` until full parity
-**Phase:** M1–M6 done; native Android and iOS hosts and `Plumix.Templates` shipped; next — the API freeze, then the parity releases (`3.47.0` / `1.11.1` / `1.1.7`)
+**Version:** `Plumix 3.47.0.2`, `Plumix.Material 1.11.1`, `Plumix.Cupertino 1.1.7` — stable since 2026-12-23; each package carries the version of the upstream it ports, a fourth number counts our own fixes
+**Phase:** M1–M6 done; native Android and iOS hosts and `Plumix.Templates` shipped; the parity releases are out and the public API is stable within the current Flutter pin; next — host gaps (native views) and the following Flutter release
 
 | Area | Status |
 |------|--------|
@@ -148,7 +148,9 @@ dotnet new plumix-app -n HelloPlumix
 | Native Android and iOS hosts | ✅ Shipped (`Plumix.Android`, `Plumix.iOS`) |
 | Cross-host parity and stability | ✅ Complete (M5) |
 | Project template (`dotnet new plumix-app`) | ✅ Shipped (`Plumix.Templates`) |
-| API freeze, then parity releases | 📋 Planned |
+| Stable release at parity with Flutter 3.47.0 | ✅ Shipped (2026-12-23) |
+| Native views, video and camera on Android and iOS | 📋 Planned |
+| Ports of `provider`, `bloc`, `slang`, sign-in and purchases | 🚧 Preview |
 
 ---
 

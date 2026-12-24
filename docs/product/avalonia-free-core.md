@@ -10,7 +10,7 @@
 ## Зачем
 
 После `1.0.0-preview.5` публичный API `Plumix`, `Plumix.Material` и
-`Plumix.Cupertino` не называет типов Avalonia (см. `avalonia-free-api.md`).
+`Plumix.Cupertino` не называет типов Avalonia (PRD `avalonia-free-api.md` — в истории git).
 Но сборка `Plumix` по-прежнему ссылается на пакеты `Avalonia`,
 `Avalonia.Skia`, `SkiaSharp` и `HarfBuzzSharp` и использует их внутри.
 Поэтому приложение на Android или iOS нельзя собрать без Avalonia, даже если

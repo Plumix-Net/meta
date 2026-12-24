@@ -2,7 +2,7 @@
 
 Frequently asked questions for articles, interviews, and website Q&A sections.
 
-_Updated 2026-12-12._
+_Updated 2026-12-24._
 
 ---
 
@@ -38,13 +38,13 @@ Android 7.0+ and iOS 15+ (native hosts on Impeller), Windows, macOS and Linux (A
 
 **Q: What is the current status?**
 
-Plumix is in preview (`3.47.0-preview.3`). Version numbers follow the upstream each package ports — Flutter 3.47.0 for `Plumix`, `material_ui` 1.11.1 for `Plumix.Material`, `cupertino_ui` 1.1.7 for `Plumix.Cupertino` — with `-preview.N` until the port matches that upstream in full. The core framework and the Material and Cupertino libraries are strict ports of Flutter 3.47 — widget reconciliation, render pipeline, gestures, navigation, scrolling, text input, accessibility. The native Android and iOS hosts and the `dotnet new plumix-app` template have shipped; the next step is the API freeze, followed by the parity releases without the `-preview` suffix.
+Stable since 2026-12-23. Version numbers follow the upstream each package ports: Flutter 3.47.0 for `Plumix`, `material_ui` 1.11.1 for `Plumix.Material`, `cupertino_ui` 1.1.7 for `Plumix.Cupertino`; a fourth number, as in `3.47.0.2`, counts our own fixes. The framework and both libraries are strict ports — widget reconciliation, render pipeline, gestures, navigation, scrolling, text input, accessibility — and Flutter's own tests are ported with them. The packages in Plumix.Packages (`provider`, `bloc`, `slang`, sign-in, purchases) are still in preview.
 
 ---
 
 **Q: Is Plumix production-ready?**
 
-Not yet. Preview versions are suitable for exploration, prototyping, and contributing; the NetBench demo app is built on them and is live on the App Store and Google Play. Expect API changes before the API freeze.
+The public API is stable: it stays compatible until the port moves to the next Flutter release. The NetBench demo app is built on Plumix and is live on the App Store and Google Play. Check the gaps first: native views, video and camera cannot be embedded on Android and iOS yet, and iOS has no Scribble.
 
 ---
 
@@ -56,7 +56,7 @@ Every C# sample in Plumix has a mirror implementation in `dart_sample/` — the 
 
 **Q: Can I contribute?**
 
-Yes. The project is open source on GitHub: https://github.com/Plumix-Net/Plumix. Bug reports, feature discussions, and pull requests are welcome.
+Yes. The project is open source on GitHub: https://github.com/Plumix-Net/Plumix. Bug reports and feature discussions are welcome from everyone. Code is developed AI-first, with a current frontier coding model; `CONTRIBUTING.md` has the workflow and the open work.
 
 ---
 
@@ -86,4 +86,4 @@ Not yet. Standard .NET/C# tooling works fine — Visual Studio, VS Code with C# 
 
 **Q: What is the license?**
 
-Plumix is licensed under the MIT License — free for both open-source and commercial use. See `LICENSE` in the repository.
+Plumix is licensed under the MIT License — free for both open-source and commercial use. See `LICENSE` in the repository. The ports in Plumix.Packages have their own `LICENSE` file.
