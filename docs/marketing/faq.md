@@ -86,4 +86,4 @@ Not yet. Standard .NET/C# tooling works fine — Visual Studio, VS Code with C# 
 
 **Q: What is the license?**
 
-Plumix is licensed under the MIT License — free for both open-source and commercial use. See `LICENSE` in the repository. The ports in Plumix.Packages have their own `LICENSE` file.
+Plumix and the ports in Plumix.Packages are licensed under the MIT License — free for both open-source and commercial use. See `LICENSE` in each repository.
