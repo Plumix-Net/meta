@@ -52,7 +52,7 @@ Planning documents (tracked by the umbrella repo):
 - Every NuGet package carries the version of the upstream it ports (Flutter
   3.47.0 for `Plumix` and hosts, `material_ui`/`cupertino_ui` for
   `Plumix.Material`/`Plumix.Cupertino`, the pub package for each
-  `Plumix.Packages` port): `-preview.N` until full parity, then `X.Y.Z`, then `X.Y.Z.N`. Policy:
+  `Plumix.Packages` port): `-preview.N` until full parity, then `-rc.N`, `X.Y.Z`, `X.Y.Z.N`. Policy:
   `Plumix/docs/VERSIONING.md`; numbers: each repo's `src/Versions.props`.
 - Product/marketing decisions live in `docs/`; code facts live in each repo's
   `AGENTS.md`. When they disagree, the code wins — fix the doc.

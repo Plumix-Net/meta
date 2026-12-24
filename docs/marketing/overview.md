@@ -150,7 +150,7 @@ dotnet new plumix-app -n HelloPlumix
 | Project template (`dotnet new plumix-app`) | ✅ Shipped (`Plumix.Templates`) |
 | Stable release at parity with Flutter 3.47.0 | ✅ Shipped (2026-12-23) |
 | Native views, video and camera on Android and iOS | 📋 Planned |
-| Ports of `provider`, `bloc`, `slang`, sign-in and purchases | 🚧 Preview |
+| Ports of `provider`, `bloc`, `slang`, sign-in and purchases | 🚧 Release candidates (2026-12-24) |
 
 ---
 

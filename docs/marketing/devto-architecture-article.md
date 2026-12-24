@@ -203,7 +203,7 @@ The cost is that the major version cannot signal my own breaking changes. In exc
 
 ## What is not done
 
-- The framework, Material and Cupertino are stable, but the ports of `provider`, `bloc` and `slang` are still in preview.
+- The framework, Material and Cupertino are stable, but the ports of `provider`, `bloc` and `slang` are release candidates.
 - Android renders on GLES. Vulkan on Android does not work through the Impeller C SDK yet.
 - No external textures on the native hosts, as said above.
 - I have phone measurements for Android only. The iOS host is checked in the simulator and by end-to-end tests, and device numbers are still to be taken.

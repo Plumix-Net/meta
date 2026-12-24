@@ -38,7 +38,7 @@ Android 7.0+ and iOS 15+ (native hosts on Impeller), Windows, macOS and Linux (A
 
 **Q: What is the current status?**
 
-Stable since 2026-12-23. Version numbers follow the upstream each package ports: Flutter 3.47.0 for `Plumix`, `material_ui` 1.11.1 for `Plumix.Material`, `cupertino_ui` 1.1.7 for `Plumix.Cupertino`; a fourth number, as in `3.47.0.2`, counts our own fixes. The framework and both libraries are strict ports — widget reconciliation, render pipeline, gestures, navigation, scrolling, text input, accessibility — and Flutter's own tests are ported with them. The packages in Plumix.Packages (`provider`, `bloc`, `slang`, sign-in, purchases) are still in preview.
+Stable since 2026-12-23. Version numbers follow the upstream each package ports: Flutter 3.47.0 for `Plumix`, `material_ui` 1.11.1 for `Plumix.Material`, `cupertino_ui` 1.1.7 for `Plumix.Cupertino`; a fourth number, as in `3.47.0.2`, counts our own fixes. The framework and both libraries are strict ports — widget reconciliation, render pipeline, gestures, navigation, scrolling, text input, accessibility — and Flutter's own tests are ported with them. The packages in Plumix.Packages (`provider`, `bloc`, `slang`, sign-in, purchases) are release candidates.
 
 ---
 
