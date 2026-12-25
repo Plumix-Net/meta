@@ -2,7 +2,7 @@
 
 > Flutter-inspired UI framework for .NET. Build declarative, widget-based applications in C# using the same architecture as Flutter — Widget, Element, RenderObject — on .NET 11, with native Impeller hosts on Android and iOS and Avalonia on desktop and in the browser.
 
-_Updated 2026-12-24._
+_Updated 2026-12-25._
 
 **Website:** https://plumix.net/
 **GitHub:** https://github.com/Plumix-Net/Plumix
@@ -131,7 +131,7 @@ dotnet new plumix-app -n HelloPlumix
 
 ## Current status
 
-**Version:** `Plumix 3.47.0.3`, `Plumix.Material 1.11.1`, `Plumix.Cupertino 1.1.7` — stable since 2026-12-23; each package carries the version of the upstream it ports, a fourth number counts our own fixes
+**Version:** `Plumix 3.47.0.4`, `Plumix.Material 1.11.1`, `Plumix.Cupertino 1.1.7` — stable since 2026-12-23; each package carries the version of the upstream it ports, a fourth number counts our own fixes
 **Phase:** M1–M6 done; native Android and iOS hosts and `Plumix.Templates` shipped; the parity releases are out and the public API is stable within the current Flutter pin; next — host gaps (native views) and the following Flutter release
 
 | Area | Status |
