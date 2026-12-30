@@ -130,7 +130,7 @@ Cupertino (iOS/macOS) adaptive widget library for the Plumix framework.
 
 Provides iOS/macOS-styled components that match Flutter's Cupertino widget library, enabling platform-adaptive UIs that automatically use the correct visual style per platform.
 
-**Components:** every control of Flutter's `cupertino_ui` 1.1.7
+**Components:** every control of Flutter's `cupertino_ui` 1.1.8
 - **Structure:** `CupertinoApp`, `CupertinoPageScaffold`, `CupertinoTabScaffold`, navigation and tab bars, iOS-style routes and sheets
 - **Controls:** buttons, `CupertinoSwitch`, `CupertinoSlider`, `CupertinoCheckbox`, `CupertinoRadio`, segmented controls, text and search fields
 - **Pickers, dialogs and menus:** date, time and wheel pickers, alert dialogs, action sheets, context menus
