@@ -50,7 +50,7 @@ Planning documents (tracked by the umbrella repo):
 - `NetBench` pins Plumix NuGet versions; bump them after a Plumix /
   Plumix.Packages release.
 - Every NuGet package carries the version of the upstream it ports (Flutter
-  3.47.0 for `Plumix` and hosts, `material_ui`/`cupertino_ui` for
+  3.50.4 for `Plumix` and hosts, `material_ui`/`cupertino_ui` for
   `Plumix.Material`/`Plumix.Cupertino`, the pub package for each
   `Plumix.Packages` port): `-preview.N` until full parity, then `-rc.N`, `X.Y.Z`, `X.Y.Z.N`. Policy:
   `Plumix/docs/VERSIONING.md`; numbers: each repo's `src/Versions.props`.
