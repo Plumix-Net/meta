@@ -1,5 +1,6 @@
 <!--
-Черновик для Хабра, 2026-12-31. Картинки лежат в docs/assets/habr-2026-12-31/ (не в git), в редактор Хабра их надо загрузить руками.
+Черновик для Хабра, 2026-12-31: https://habr.com/ru/articles/1127302/ (не опубликован). Картинки лежат в
+docs/assets/habr-2026-12-31/ (не в git) и загружены на Habrastorage; на Хабре у них нет подписей.
 Обложка: cover.png
 Хабы: .NET, C#, Flutter, Разработка мобильных приложений
 Теги: Plumix, Flutter, C#, .NET, Impeller, Avalonia, iOS, Android, open source
@@ -98,7 +99,9 @@ public override Widget Build(BuildContext context) => new CupertinoPageScaffold(
         [
             CupertinoListTile.Notched(
                 title: new Text("Авиарежим"),
-                trailing: new CupertinoSwitch(_airplane, on => SetState(() => _airplane = on))),
+                trailing: new CupertinoSwitch(
+                    _airplane,
+                    on => SetState(() => _airplane = on))),
         ])),
     ]));
 ```
